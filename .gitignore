@@ -1,0 +1,14 @@
+/bin/
+/run-*/
+CodexWatcher.ini
+*.exe
+*.dll
+*.sys
+*.pdb
+*.ico
+*.lnk
+*.log
+*.zip
+*.json
+.env*
+/.vs/
